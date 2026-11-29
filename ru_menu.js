@@ -6,14 +6,14 @@
             type: 'catalog',
             action: 'fresh_movies',
             title: 'Свежие релизы (кино)',
-            url: 'discover/movie?sort_by=primary_release_date.desc&vote_count.gte=15',
+            url: 'discover/movie?sort_by=primary_release_date.desc&vote_count.gte=25&popularity.gte=5',
             icon: 'M13 2.05v3.02c3.92.49 7 3.82 7 7.93 0 4.42-3.58 8-8 8s-8-3.58-8-8c0-4.11 3.08-7.44 7-7.93V2.05C5.95 2.58 2 6.85 2 12c0 5.52 4.48 10 10 10s10-4.48 10-10c0-5.15-3.95-9.42-9-9.95z'
         },
         {
             type: 'catalog',
             action: 'fresh_series',
             title: 'Свежие релизы (сериалы)',
-            url: 'discover/tv?without_genres=16&sort_by=first_air_date.desc&vote_count.gte=15',
+            url: 'discover/tv?without_genres=16&sort_by=first_air_date.desc&vote_count.gte=25&popularity.gte=5',
             icon: 'M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 12.5v-9l6 4.5-6 4.5z'
         },
         {
@@ -34,14 +34,14 @@
             type: 'catalog',
             action: 'ru_new_movies',
             title: 'Новые русские фильмы',
-            url: 'discover/movie?with_origin_country=RU&sort_by=primary_release_date.desc',
+            url: 'discover/movie?with_origin_country=RU&sort_by=primary_release_date.desc&popularity.gte=3',
             icon: 'M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z'
         },
         {
             type: 'catalog',
             action: 'ru_new_series',
             title: 'Новые русские сериалы',
-            url: 'discover/tv?with_origin_country=RU&sort_by=first_air_date.desc',
+            url: 'discover/tv?with_origin_country=RU&sort_by=first_air_date.desc&popularity.gte=3',
             icon: 'M10 16.5l6-4.5-6-4.5v9zM12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z'
         },
         {
@@ -62,14 +62,14 @@
             type: 'catalog',
             action: 'all_new_movies',
             title: 'Новинки кино',
-            url: 'discover/movie?sort_by=primary_release_date.desc',
+            url: 'discover/movie?sort_by=primary_release_date.desc&vote_count.gte=15&popularity.gte=5',
             icon: 'M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z'
         },
         {
             type: 'catalog',
             action: 'all_new_series',
             title: 'Новинки сериалов',
-            url: 'discover/tv?without_genres=16&sort_by=first_air_date.desc',
+            url: 'discover/tv?without_genres=16&sort_by=first_air_date.desc&vote_count.gte=15&popularity.gte=5',
             icon: 'M18 3v2h-2V3H8v2H6V3H4v18h2v-2h2v2h8v-2h2v2h2V3h-2zM8 17H6v-2h2v2zm0-4H6v-2h2v2zm0-4H6V7h2v2zm10 8h-2v-2h2v2zm0-4h-2v-2h2v2zm0-4h-2V7h2v2z'
         },
         {
@@ -132,7 +132,7 @@
             type: 'catalog',
             action: 'kr_new_doramas',
             title: 'Новые дорамы',
-            url: 'discover/tv?with_original_language=ko&without_genres=16&sort_by=first_air_date.desc',
+            url: 'discover/tv?with_original_language=ko&without_genres=16&sort_by=first_air_date.desc&vote_count.gte=10&popularity.gte=5',
             icon: 'M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3zm-4.4 15.55l-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05z'
         },
         {
@@ -176,6 +176,13 @@
             title: 'Документальное',
             url: 'discover/movie?with_genres=99&sort_by=popularity.desc',
             icon: 'M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z'
+        },
+        {
+            type: 'catalog',
+            action: 'music_concerts',
+            title: 'Концерты и музыка',
+            url: 'discover/movie?with_genres=10402&sort_by=popularity.desc',
+            icon: 'M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z'
         },
         {
             type: 'catalog',
