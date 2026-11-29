@@ -14,7 +14,7 @@
 
         movies.on('hover:enter', function () {
             Lampa.Activity.push({
-                url: 'discover/movie?with_origin_country=RU&sort_by=popularity.desc',
+                url: 'discover/movie?with_origin_country=RU&sort_by=popularity.desc&vote_count.gte=10',
                 title: 'Русские фильмы',
                 component: 'category_full',
                 source: 'tmdb',
@@ -24,7 +24,7 @@
 
         series.on('hover:enter', function () {
             Lampa.Activity.push({
-                url: 'discover/tv?with_origin_country=RU&sort_by=popularity.desc',
+                url: 'discover/tv?with_origin_country=RU&sort_by=popularity.desc&vote_count.gte=10',
                 title: 'Русские сериалы',
                 component: 'category_full',
                 source: 'tmdb',
