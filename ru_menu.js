@@ -96,3 +96,158 @@
         {
             type: 'catalog',
             action: 'top_movies',
+            title: 'Топ кино',
+            url: 'discover/movie?sort_by=vote_average.desc&vote_count.gte=150',
+            icon: 'M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z'
+        },
+        {
+            type: 'catalog',
+            action: 'top_series',
+            title: 'Топ сериалы',
+            url: 'discover/tv?without_genres=16&sort_by=vote_average.desc&vote_count.gte=150',
+            icon: 'M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z'
+        },
+        {
+            type: 'catalog',
+            action: 'mood_chill',
+            title: 'На вечер / ненапряжное',
+            url: 'discover/movie?with_genres=35|10751&without_genres=27,53,18&sort_by=popularity.desc',
+            icon: 'M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.89 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4v-2z'
+        },
+        {
+            type: 'catalog',
+            action: 'mood_dark',
+            title: 'Мрачное и напряжённое',
+            url: 'discover/movie?with_genres=53|80|9648&without_genres=16,35&sort_by=popularity.desc',
+            icon: 'M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z'
+        },
+        {
+            type: 'catalog',
+            action: 'kr_doramas',
+            title: 'Дорамы',
+            url: 'discover/tv?with_original_language=ko&without_genres=16&sort_by=popularity.desc',
+            icon: 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'
+        },
+        {
+            type: 'catalog',
+            action: 'kr_new_doramas',
+            title: 'Новые дорамы',
+            url: 'discover/tv?with_original_language=ko&without_genres=16&sort_by=first_air_date.desc',
+            icon: 'M16.5 3c-1.74 0-3.41.81-4.5 2.09C10.91 3.81 9.24 3 7.5 3 4.42 3 2 5.42 2 8.5c0 3.78 3.4 6.86 8.55 11.54L12 21.35l1.45-1.32C18.6 15.36 22 12.28 22 8.5 22 5.42 19.58 3 16.5 3zm-4.4 15.55l-.1.1-.1-.1C7.14 14.24 4 11.39 4 8.5 4 6.5 5.5 5 7.5 5c1.54 0 3.04.99 3.57 2.36h1.87C13.46 5.99 14.96 5 16.5 5c2 0 3.5 1.5 3.5 3.5 0 2.89-3.14 5.74-7.9 10.05z'
+        },
+        {
+            type: 'catalog',
+            action: 'asia_doramas',
+            title: 'Азиатские дорамы',
+            url: 'discover/tv?with_original_language=ko|zh|ja&without_genres=16&sort_by=popularity.desc',
+            icon: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z'
+        },
+        {
+            type: 'catalog',
+            action: 'tr_series',
+            title: 'Турецкие сериалы',
+            url: 'discover/tv?with_original_language=tr&without_genres=16&sort_by=popularity.desc',
+            icon: 'M12 22c1.1 0 2-.9 2-2h-4c0 1.1.89 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z'
+        },
+        {
+            type: 'catalog',
+            action: 'uk_series',
+            title: 'Британские сериалы',
+            url: 'discover/tv?with_origin_country=GB&without_genres=16&sort_by=popularity.desc',
+            icon: 'M14 2H6c-1.1 0-1.99.9-1.99 2L4 20c0 1.1.89 2 1.99 2H18c1.1 0 2-.9 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z'
+        },
+        {
+            type: 'catalog',
+            action: 'cartoons',
+            title: 'Мультфильмы',
+            url: 'discover/movie?with_genres=16&sort_by=popularity.desc',
+            icon: 'M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l4.59-4.58L18 11l-6 6z'
+        },
+        {
+            type: 'catalog',
+            action: 'anime_series',
+            title: 'Аниме',
+            url: 'discover/tv?with_original_language=ja&with_genres=16&sort_by=popularity.desc',
+            icon: 'M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8z'
+        },
+        {
+            type: 'catalog',
+            action: 'documentaries',
+            title: 'Документальное',
+            url: 'discover/movie?with_genres=99&sort_by=popularity.desc',
+            icon: 'M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-1 9H9V9h10v2zm-4 4H9v-2h6v2zm4-8H9V5h10v2z'
+        },
+        {
+            type: 'catalog',
+            action: 'mature_movies',
+            title: 'Кино 18+',
+            url: 'discover/movie?with_genres=27|53|18&without_genres=16&sort_by=popularity.desc',
+            icon: 'M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z'
+        },
+        {
+            type: 'search',
+            action: 'quick_search',
+            title: 'Быстрый поиск',
+            icon: 'M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z'
+        }
+    ];
+
+    function createItem(cfg) {
+        return $('<li class="menu__item selector" data-action="' + cfg.action + '">' +
+            '<div class="menu__ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="' + cfg.icon + '"/></svg></div>' +
+            '<div class="menu__text">' + cfg.title + '</div>' +
+        '</li>');
+    }
+
+    function openAction(cfg) {
+        if (!window.Lampa) return;
+
+        if (cfg.type === 'search') {
+            if (Lampa.Search && typeof Lampa.Search.open === 'function') {
+                Lampa.Search.open();
+            } else if (Lampa.Activity && typeof Lampa.Activity.push === 'function') {
+                Lampa.Activity.push({
+                    component: 'search',
+                    title: cfg.title
+                });
+            }
+            return;
+        }
+
+        if (Lampa.Activity && typeof Lampa.Activity.push === 'function') {
+            Lampa.Activity.push({
+                url: cfg.url,
+                title: cfg.title,
+                component: 'category_full',
+                source: 'tmdb',
+                page: 1
+            });
+        }
+    }
+
+    function startPlugin() {
+        var list = $('.menu .menu__list').eq(0);
+        if (!list.length) return;
+
+        for (var i = 0; i < ITEMS.length; i++) {
+            var cfg = ITEMS[i];
+            if (list.find('[data-action="' + cfg.action + '"]').length) continue;
+
+            (function (itemCfg) {
+                var el = createItem(itemCfg);
+                el.on('hover:enter', function () {
+                    openAction(itemCfg);
+                });
+                list.append(el);
+            })(cfg);
+        }
+    }
+
+    if (window.appready) {
+        startPlugin();
+    } else if (window.Lampa && Lampa.Listener) {
+        Lampa.Listener.follow('app', function (e) {
+            if (e.type === 'ready') startPlugin();
+        });
+    }
+})();
