@@ -5,62 +5,86 @@
         {
             action: 'ru_movies',
             title: 'Русские фильмы',
-            url: 'discover/movie?with_origin_country=RU&sort_by=popularity.desc',
+            url: 'discover/movie?with_origin_country=RU&sort_by=popularity.desc&language=ru-RU',
             icon: 'M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z'
         },
         {
             action: 'ru_series',
             title: 'Русские сериалы',
-            url: 'discover/tv?with_origin_country=RU&sort_by=popularity.desc',
+            url: 'discover/tv?with_origin_country=RU&sort_by=popularity.desc&language=ru-RU',
             icon: 'M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z'
         },
         {
             action: 'ru_new_movies',
             title: 'Новые русские фильмы',
-            url: 'discover/movie?with_origin_country=RU&sort_by=primary_release_date.desc',
+            url: 'discover/movie?with_origin_country=RU&sort_by=primary_release_date.desc&language=ru-RU',
             icon: 'M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z'
         },
         {
             action: 'ru_new_series',
             title: 'Новые русские сериалы',
-            url: 'discover/tv?with_origin_country=RU&sort_by=first_air_date.desc',
+            url: 'discover/tv?with_origin_country=RU&sort_by=first_air_date.desc&language=ru-RU',
             icon: 'M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 12.5v-9l6 4.5-6 4.5z'
         },
         {
             action: 'all_movies',
             title: 'Все фильмы',
-            url: 'discover/movie?sort_by=popularity.desc',
+            url: 'discover/movie?sort_by=popularity.desc&language=ru-RU',
             icon: 'M18 4l2 4h-3l-2-4h-2l2 4h-3l-2-4H8l2 4H7L5 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V4h-4z'
         },
         {
             action: 'all_series',
             title: 'Все сериалы',
-            url: 'discover/tv?without_genres=16&sort_by=popularity.desc',
+            url: 'discover/tv?without_genres=16&sort_by=popularity.desc&language=ru-RU',
             icon: 'M21 3H3c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h5v2h8v-2h5c1.1 0 1.99-.9 1.99-2L23 5c0-1.1-.9-2-2-2zm0 14H3V5h18v12z'
         },
         {
             action: 'all_new_movies',
             title: 'Новинки кино',
-            url: 'discover/movie?sort_by=primary_release_date.desc',
+            url: 'discover/movie?sort_by=primary_release_date.desc&language=ru-RU',
             icon: 'M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z'
         },
         {
             action: 'all_new_series',
             title: 'Новинки сериалов',
-            url: 'discover/tv?without_genres=16&sort_by=first_air_date.desc',
+            url: 'discover/tv?without_genres=16&sort_by=first_air_date.desc&language=ru-RU',
             icon: 'M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm-8 12.5v-9l6 4.5-6 4.5z'
         },
         {
             action: 'kr_doramas',
             title: 'Дорамы',
-            url: 'discover/tv?with_original_language=ko&without_genres=16&sort_by=popularity.desc',
+            url: 'discover/tv?with_original_language=ko&without_genres=16&sort_by=popularity.desc&language=ru-RU',
             icon: 'M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'
         },
         {
             action: 'kr_new_doramas',
             title: 'Новые дорамы',
-            url: 'discover/tv?with_original_language=ko&without_genres=16&sort_by=first_air_date.desc',
+            url: 'discover/tv?with_original_language=ko&without_genres=16&sort_by=first_air_date.desc&language=ru-RU',
             icon: 'M17 10.5V7c0-.55-.45-1-1-1H4c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h12c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z'
+        },
+        {
+            action: 'asia_doramas',
+            title: 'Азиатские дорамы',
+            url: 'discover/tv?with_original_language=ko|zh|ja&without_genres=16&sort_by=popularity.desc&language=ru-RU',
+            icon: 'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z'
+        },
+        {
+            action: 'cartoons',
+            title: 'Мультфильмы',
+            url: 'discover/movie?with_genres=16&sort_by=popularity.desc&language=ru-RU',
+            icon: 'M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14l-5-5 1.41-1.41L12 14.17l4.59-4.58L18 11l-6 6z'
+        },
+        {
+            action: 'anime_series',
+            title: 'Аниме',
+            url: 'discover/tv?with_original_language=ja&with_genres=16&sort_by=popularity.desc&language=ru-RU',
+            icon: 'M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16c2.76 0 5-2.24 5-5 0-4.42-4.03-8-9-8z'
+        },
+        {
+            action: 'mature_movies',
+            title: 'Кино 18+',
+            url: 'discover/movie?certification_country=US&certification=R|NC-17&sort_by=popularity.desc&language=ru-RU',
+            icon: 'M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z'
         }
     ];
 
