@@ -19,49 +19,82 @@
         }
     ];
 
-    function hookMainPage() {
-        if (!Lampa.Api || !Lampa.Api.sources || !Lampa.Api.sources.tmdb || Lampa.Api.sources.tmdb._ruHooked) return;
+    function loadRussianRows(done) {
+        var loaded = [];
+        var left = ROWS.length;
 
-        var origMain = Lampa.Api.sources.tmdb.main;
-        Lampa.Api.sources.tmdb._ruHooked = true;
+        ROWS.forEach(function (row, idx) {
+            var endpoint = Lampa.TMDB.api(row.url + '&page=1');
 
-        Lampa.Api.sources.tmdb.main = function (params, oncomplite, onerror) {
-            origMain.call(this, params, function (data) {
-                var results = Array.isArray(data) ? data : [];
-                var loaded = [];
-                var left = ROWS.length;
-
-                ROWS.forEach(function (row, idx) {
-                    var endpoint = Lampa.TMDB.api(row.url + '&page=1');
-
-                    Lampa.Network.silent(endpoint, function (json) {
-                        if (json && json.results && json.results.length) {
-                            json.results.forEach(function (item) {
-                                item.media_type = row.type;
-                            });
-
-                            loaded[idx] = {
-                                results: json.results,
-                                title: row.title,
-                                url: row.url,
-                                source: 'tmdb'
-                            };
-                        }
-                        finish();
-                    }, function () {
-                        finish();
+            Lampa.Network.silent(endpoint, function (json) {
+                if (json && json.results && json.results.length) {
+                    json.results.forEach(function (item) {
+                        item.media_type = row.type;
                     });
-                });
 
-                function finish() {
-                    left--;
-                    if (left > 0) return;
-
-                    var valid = loaded.filter(Boolean);
-                    oncomplite(valid.concat(results));
+                    loaded[idx] = {
+                        results: json.results,
+                        title: row.title,
+                        url: row.url,
+                        source: 'tmdb',
+                        params: {
+                            module: 'tmdb'
+                        }
+                    };
                 }
-            }, onerror);
-        };
+                finish();
+            }, function () {
+                finish();
+            });
+        });
+
+        function finish() {
+            left--;
+            if (left > 0) return;
+            done(loaded.filter(Boolean));
+        }
+    }
+
+    function hookMainPage() {
+        // 1. Хук для новых версий Lampa (через Lampa.Maker.map('Main'))
+        if (Lampa.Maker && Lampa.Maker.map && !Lampa.Maker._ruMainHooked) {
+            var origMap = Lampa.Maker.map;
+            Lampa.Maker._ruMainHooked = true;
+
+            Lampa.Maker.map = function (name) {
+                var res = origMap.apply(this, arguments);
+                if (name === 'Main' && res && res.Items && !res.Items._ruHooked) {
+                    var origOnCreate = res.Items.onCreate;
+                    res.Items._ruHooked = true;
+
+                    res.Items.onCreate = function () {
+                        var self = this;
+                        loadRussianRows(function (ruRows) {
+                            ruRows.forEach(function (r) {
+                                self.append(r);
+                            });
+                        });
+                        if (origOnCreate) return origOnCreate.apply(this, arguments);
+                    };
+                }
+                return res;
+            };
+        }
+
+        // 2. Хук для классического Lampa.Api.sources.tmdb.main
+        if (Lampa.Api && Lampa.Api.sources && Lampa.Api.sources.tmdb && !Lampa.Api.sources.tmdb._ruHooked) {
+            var origMain = Lampa.Api.sources.tmdb.main;
+            Lampa.Api.sources.tmdb._ruHooked = true;
+
+            Lampa.Api.sources.tmdb.main = function (params, oncomplite, onerror) {
+                origMain.call(this, params, function (data) {
+                    var results = Array.isArray(data) ? data : [];
+                    loadRussianRows(function (ruRows) {
+                        oncomplite(ruRows.concat(results));
+                    });
+                }, onerror);
+            };
+        }
     }
 
     function addMenuItems() {
@@ -100,6 +133,9 @@
         hookMainPage();
         addMenuItems();
     }
+
+    // Ставим хук максимально рано, ещё до appready
+    hookMainPage();
 
     if (window.appready) {
         startPlugin();
